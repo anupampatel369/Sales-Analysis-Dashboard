@@ -39,7 +39,7 @@ This dashboard can be used to explore:
  * Where business performance can improve.
 
 # Screenshorts
-[Dashboard Preview] ()
+[Dashboard Preview] (https://github.com/anupampatel369/Sales-Analysis-Dashboard/blob/main/Super%20Store%20Sales%20Dashboard.png)
 
 
 
